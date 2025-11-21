@@ -1,0 +1,218 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ======== header area ======== */
+header img{
+    width: 300px;
+    height: auto;
+    
+}
+/* ============================= */
+
+
+/* ======== nav area ======== */
+nav{
+    margin: 0px 10px 0px 10px;
+    background-color: rgb(51, 51, 51);
+}
+
+nav ul{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+nav ul li{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style-type: none;
+    padding: 25px 0px 25px 0px;
+}
+
+nav ul li a{
+    color: white;
+    font-size: large;
+}
+/* ========================= */
+
+/* ======== Homepage ======== */
+
+/* ---- main area ---- */
+/* ---- article 1 ---- */
+.hp-art1-h1{
+    color: rgb(255, 1, 18);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 25px 10px 25px 10px;
+    
+    
+}
+
+.hp-art1-p1{
+    color: rgb(112, 104, 115);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    border-style: solid;
+    border-color:  rgb(204, 204, 204);
+    margin: 0px 10px 0px 10px;
+    padding: 15px 5px 15px 5px;
+    
+}
+
+/* ---- article 2 ---- */
+.hp-art2-h2{
+    color: rgb(112, 104, 115);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 15px 10px 15px 10px;
+}
+
+.hp-img{
+    margin: 0px 10px 15px 10px;
+}
+
+.hp-art2-p1{
+    color: rgb(112, 104, 115);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+    margin: 0px 10px 20px 10px;
+}
+/* ========================== */
+
+/* ======== Contact Us page ======== */
+
+/* ---- Header ----- */
+.cu-header-h1{
+    color: rgb(238, 11, 27);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px 0px 20px 5px;
+}
+
+/* ---- Main Area ---- */
+
+/* ---- article ---- */
+.cu-img{
+    margin: 0px 0px 20px 5px;
+}
+
+.cu-art-h2{
+    color: rgb(106, 104, 113);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 0px 20px 5px;
+}
+
+article ul li{
+    color: rgb(106, 104, 113);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 0px 0px 5px;
+}
+
+.cu-hyperlink{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0px 0px 0px 5px;
+}
+/* ================================= */
+
+
+/* ========= Gallery page ======== */
+
+/* ---- header area ---- */
+.ga-header-h1{
+    color: rgb(241, 11, 12);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px 0px 0px 5px;
+}
+
+/* ---- images ---- */
+.ga-art-img1{
+    margin: 0px 50px 0px 5px;
+}
+
+.ga-art-img2{
+    margin: 0px 50px 0px 0px;
+}
+
+.ga-art-img4{
+    margin: 0px 50px 0px 5px;
+}
+
+.ga-art-img5{
+    margin: 0px 50px 0px 0px;
+}
+
+/* ---- hyperlink ---- */
+.ga-hyperlink{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: large;
+    margin: 30px 0px 0px 10px;
+}
+/* ============================== */
+
+
+/* ======== News page ======== */
+
+/* ---- header area ---- */
+.news-header-h1{
+    color: rgb(252, 2, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px 0px 20px 10px;
+}
+/* ----main area ----*/
+/* ---- article ---- */
+.news-art-h2{
+    color: rgb(98, 101, 100);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px 0px 30px 10px;
+}
+
+.news-art-p1{
+    color: rgb(107, 113, 116);
+    font-family: Arial, Helvetica, sans-serif;
+    border-top: solid;
+    border-left: solid;
+    border-right: solid;
+    margin: 10px 10px 0px 10px;
+}
+
+.news-art-p2{
+    color: rgb(75, 146, 110);
+    font-family: Arial, Helvetica, sans-serif;
+    border-left: rgb(107, 113, 116) solid;
+    border-right: rgb(107, 113, 116) solid;
+    border-bottom: rgb(107, 113, 116) solid;
+    margin: 0px 10px 10px 10px;
+}
+
+/* ---- News Footer ---- */
+footer a{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0px 0px 0px 10px;
+}
+
+.news-footer-hr{
+    margin: 20px 10px 20px 10px;
+}
+
+/* ======== footer area ======== */
+footer p{
+    color: rgb(112, 104, 115);
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 15px 0px 30px 0px;
+}
+
+footer hr{
+    margin: 0px 10px 0px 10px;
+}
+
+p.test1{
+    border-style: solid;
+}
+
+.test2{
+    color: blue;
+}
